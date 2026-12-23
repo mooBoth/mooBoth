@@ -10,7 +10,7 @@ Hi, I'm Chinnawat. I work as a QA tester at SCB TechHub, build full stack web ap
 
 | Project | What it does | Built with |
 |---|---|---|
-| **EyeMod**, KMUTT emergency notification and AI chatbot platform (thesis, team of 3) | Real-time incident map, push alerts and a RAG chatbot. Caching cut average response time from 8,037 ms to 119 ms at 50 users per second. Rated 4.89/5 by 390 students. Best Project Award (CIT Department), presented at IMKEN 2026. | Next.js, TypeScript, Supabase, LangChain, pgvector, CI/CD |
+| **EyeMod**, KMUTT emergency notification and AI chatbot platform (thesis, team of 3) | Real-time incident map, push alerts and a RAG chatbot. I handled testing, the user survey and documentation. Load testing at 50 users per second led to a caching fix that cut average response time from 8,037 ms to 119 ms. Rated 4.89/5 by 390 students. Best Project Award (CIT Department), presented at IMKEN 2026. | Next.js, TypeScript, Supabase, LangChain, pgvector, CI/CD |
 | **[Chormale](https://chormale-workspace.vercel.app/)**, sign shop platform (solo, private repo) | Storefront, price calculator, quotations, work orders and accounting, with 6 user roles protected by row-level security. | React, TypeScript, Supabase, Vercel |
 | **[Badminton](https://github.com/mooBoth/Badminton)**, tournament platform | Registration, match scoring and finance for admins, referees and players. | Next.js, TypeScript, Supabase, Tailwind CSS |
 
